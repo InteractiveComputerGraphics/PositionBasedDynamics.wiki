@@ -1,4 +1,3 @@
-# PositionBasedDynamics
 ## Coming soon
 
 * At the moment we search for a collision detection algorithm for our demos. At the same time we already test collision and contact constraints with friction for particle models and rigid bodies. 
